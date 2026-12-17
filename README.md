@@ -49,6 +49,6 @@ k6 run -e PROFILE=stress --out json=results/stress-samples.json.gz .\habitica-lo
 
 На каждой ступени удержания p95 ≤ 2 000 мс, доля HTTP-ошибок < 1%, доля пройденных проверок ≥ 99%, достигнутый RPS ≥ 95% задания. За профиль допустимо 0 пропущенных итераций. Разгон и подготовка учётной записи в результаты ступеней не входят. Код выхода k6 `99` означает, что нарушен хотя бы один порог. Для стресс-теста это результат измерения, который нужно разобрать по ступеням.
 
-Данные в `evidence/` получены на отдельном Linux-стенде с той же версией Habitica. При повторе на Windows задержки могут отличаться. В `evidence/metrics.csv` собрана сводка по ступеням. Сырые метрики профиля `load` сохранены в `evidence/load-samples.json.gz`. Архив `Lab5-Habitica.zip` содержит сырые метрики обоих профилей.
+Данные в `evidence/` получены на отдельном Linux-стенде с той же версией Habitica. При повторе на Windows задержки могут отличаться. В `evidence/metrics.csv` собрана сводка по ступеням. Сырые метрики k6 сохранены в `evidence/load-samples.json.gz` и `evidence/stress-samples.json.gz`.
 
 [Документация k6](https://grafana.com/docs/k6/latest/) · [Установка k6](https://grafana.com/docs/k6/latest/set-up/install-k6/)
